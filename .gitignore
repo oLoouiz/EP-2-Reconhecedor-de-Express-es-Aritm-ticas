@@ -1,0 +1,6 @@
+node_modules/
+*.log
+*_temp.html
+gramatica_body.html
+.DS_Store
+Thumbs.db
