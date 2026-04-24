@@ -55,7 +55,7 @@ class ASTParser
     while current == '+' || current == '-'
       op    = consume
       right = parse_t
-      left  = [op == '+' ? 'soma' : 'diferenca', left, right]
+      left  = [op == '+' ? 'soma' : 'diferenca', right, left]
     end
     left
   end
